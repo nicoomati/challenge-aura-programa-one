@@ -1,4 +1,4 @@
-# challenge-aura-programa-one
+# challenge-alura-programa-one
 En este repositorio podrán encontrar el desafío impuesto por Alura Latam, del curso de programación del programa ONE
 
 Para poder jugar a este juego, lo primero que debes hacer es ingresar al link del juego.
